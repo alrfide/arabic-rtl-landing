@@ -1,3 +1,26 @@
+<!-- cover-section:start -->
+<p align="center"><img src="docs/cover.png" alt="صفحة هبوط عربية — Arabic Landing Page" width="100%"></p>
+
+## صفحة هبوط عربية — Arabic Landing Page
+
+قالب صفحة هبوط عربية كاملة الاتجاه RTL، داكن أنيق بلمسة ذهبية، متجاوب ومصمم للجوال أولاً.
+
+### المشكلة
+صفحات عربية مكسورة الاتجاه وبطيئة لا تحوّل الزائر إلى عميل.
+
+### الحل
+صفحة سريعة بلا مكتبات وبلا خطوات بناء: قسم بطل بعدّادات متحركة وأزرار إجراء واضحة.
+
+### أمثلة ومميزات
+- عدّادات إنجاز، أقسام خدمات وأسعار، زر طلب مباشر، تعمل بفتح الملف فقط.
+
+**التقنيات:** HTML/CSS/JS خالص، RTL، تصميم متجاوب.
+
+> Complete Arabic RTL landing page template, elegant dark with gold accent, mobile-first and responsive. No libraries, no build step — open index.html and it works.
+
+---
+<!-- cover-section:end -->
+
 # Arabic RTL Landing Page — صفحة هبوط عربية RTL
 
 قالب صفحة هبوط عربية كاملة الاتجاه (RTL)، داكن أنيق بلمسة ذهبية، متجاوب ومصمم للجوال أولاً.
