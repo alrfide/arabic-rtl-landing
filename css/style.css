@@ -73,3 +73,9 @@ a{color:inherit;text-decoration:none}
     background:var(--bg-alt);padding:1.2rem;border-bottom:1px solid var(--border)}
   .nav.open{display:flex}
 }
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}

@@ -15,10 +15,35 @@
   }
 
   // Animated counters when the hero stats scroll into view
+  var counters = document.querySelectorAll("[data-count]");
+  var motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var showCountersImmediately = motionPreference.matches;
+  var io;
+
+  function counterTarget(el) {
+    return parseInt(el.getAttribute("data-count"), 10) || 0;
+  }
+
+  function finishCounters() {
+    showCountersImmediately = true;
+    if (io) io.disconnect();
+    counters.forEach(function (el) { el.textContent = counterTarget(el); });
+  }
+  function onMotionChange(e) {
+    if (e.matches) finishCounters();
+  }
+  if (motionPreference.addEventListener) {
+    motionPreference.addEventListener("change", onMotionChange);
+  } else {
+    motionPreference.addListener(onMotionChange);
+  }
+
   function animateCount(el) {
-    var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    if (showCountersImmediately) return;
+    var target = counterTarget(el);
     var start = null;
     function step(ts) {
+      if (showCountersImmediately) return;
       if (!start) start = ts;
       var p = Math.min((ts - start) / 1200, 1);
       el.textContent = Math.round(target * p);
@@ -26,9 +51,11 @@
     }
     requestAnimationFrame(step);
   }
-  var counters = document.querySelectorAll("[data-count]");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
+
+  if (showCountersImmediately) {
+    finishCounters();
+  } else if ("IntersectionObserver" in window) {
+    io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { animateCount(en.target); io.unobserve(en.target); }
       });
