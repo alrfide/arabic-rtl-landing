@@ -73,3 +73,12 @@ $50 launch price for first clients, 48-hour delivery.
 
 ## الترخيص / License
 MIT — استخدمه بحرية. / MIT — use it freely.
+
+---
+
+## اطلب نظاماً مشابهاً لنشاطك
+
+أبني مواقع وأنظمة عربية RTL للمطاعم والمتاجر والعيادات والمعاهد: صفحة طلب واتساب، منيو QR، حجز مواعيد، لوحة تحكم، أو شات بوت دعم — بتصميم بهوية نشاطك وتسليم سريع.
+
+- واتساب: https://wa.me/967771796368
+- ملفي وخدماتي على Contra: https://contra.com/abdulaleem_alrfide_gvhbctkn
